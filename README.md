@@ -1,54 +1,61 @@
 # yPeléTools
 
-**Uma central de ferramentas multimídia e utilitários para Windows.**
+**Baixe, converta, crie e organize mídia no Windows, em um único aplicativo.**
 
-O **yPeléTools** é um aplicativo desktop desenvolvido para reunir diferentes ferramentas de downloads, conversão, gerenciamento de arquivos, áudio e manutenção do sistema em um único lugar.
+O **yPeléTools** é um aplicativo para Windows que reúne downloads, conversão de arquivos, ferramentas de áudio, imagem e vídeo com inteligência artificial e manutenção do sistema. Tudo com fila, progresso e pastas de destino próprias, sem precisar de vários programas separados.
 
-Com uma interface moderna e intuitiva, o projeto busca simplificar tarefas do dia a dia, oferecendo recursos integrados, organização e praticidade, sem a necessidade de utilizar diversos programas separados.
+[**⬇️ Baixar a versão mais recente**](https://github.com/SenhorMKG/ypeletools-updates/releases/latest)
 
 ## ✨ Recursos
 
-### 🎵 Downloads e multimídia
-- **YouTube:** download de vídeos, músicas e playlists.
-- **SoundCloud:** download de faixas e playlists.
-- **Spotify:** pesquisa e identificação de músicas.
-- **Imagens:** ferramentas para pesquisa e download de imagens.
-- **yTorrents:** integração para localizar e gerenciar arquivos torrent.
-- **Web Hub:** central de acesso a diferentes serviços e fontes de conteúdo.
+### 📥 Baixar
+- **YouTube e SoundCloud:** vídeos, músicas e playlists, com escolha de formato e qualidade.
+- **Spotify:** lê faixas, álbuns e playlists e procura a gravação correspondente de cada música.
+- **Redes sociais:** Instagram, TikTok, X, Facebook e Pinterest.
+- **Web Hub:** mídia e arquivos a partir de links de outros sites públicos.
+- **yTorrents:** arquivos `.torrent`, links magnet e links diretos (MEGA, MediaFire, Pixeldrain e Dropbox).
+- **Capas e thumbnails:** imagens do YouTube, Spotify e SoundCloud nas resoluções disponíveis.
 
-### 🎧 Ferramentas de áudio
-- **Vocal Remover:** separação de vocais, instrumentais e outros elementos de áudio utilizando inteligência artificial.
-- **Analisador de áudio:** ferramentas para identificação de BPM, tonalidade e informações musicais.
-- **Conversão de formatos:** processamento e conversão de arquivos de áudio.
-- **Metadados e capas:** organização e edição de informações dos arquivos musicais.
+### 🎛️ Criar
+- **Conversor:** áudio, vídeo, imagens e documentos.
+- **Vocal Remover:** separa vocais e instrumental com inteligência artificial.
+- **Analyser:** identifica BPM, tonalidade e informações da música.
+- **Imagens:** remoção de fundo e aumento de resolução.
+- **Vídeo com IA:** ampliação para 720p, 1080p e 4K.
+- **Transcrever:** transforma áudio e vídeo em texto ou legenda (TXT, SRT e VTT), no próprio computador.
 
-### 🖥️ Sistema e produtividade
-- **System Care:** ferramentas para análise, limpeza e organização de arquivos.
-- **Gerenciamento de downloads:** filas, processamento simultâneo, acompanhamento de progresso e controle das tarefas.
-- **Organização de arquivos:** gerenciamento de diretórios e destinos personalizados.
-- **Configurações personalizadas:** opções de desempenho, aparência, fontes, animações e comportamento do aplicativo.
+### 🖥️ Sistema
+- **System Care:** limpeza, organização de pastas, arquivos duplicados e análise de armazenamento, sempre com a sua confirmação.
+- **Filas:** vários downloads ao mesmo tempo, com progresso, pausa e nova tentativa.
+- **Personalização:** temas, fontes, animações, desempenho e uma pasta de destino para cada ferramenta.
 
-## 🚀 Proposta do projeto
+## 💻 Requisitos
 
-O yPeléTools está em constante desenvolvimento, recebendo melhorias, correções e novos recursos.
+- Windows 10 ou Windows 11, 64 bits.
+- Internet durante a instalação, para baixar os componentes do aplicativo.
+- Os modelos de inteligência artificial são baixados na primeira vez em que você usa cada ferramenta.
 
-A proposta é construir uma plataforma cada vez mais completa, combinando multimídia, produtividade e ferramentas de sistema em uma experiência unificada.
+## 🚀 Como instalar
 
-## 💻 Compatibilidade
+1. Abra a [página da versão mais recente](https://github.com/SenhorMKG/ypeletools-updates/releases/latest).
+2. Em **Assets**, baixe o arquivo que começa com `YPeleTools-Setup`.
+3. Abra o instalador e siga as etapas. Não é preciso ser administrador.
 
-- Windows 10 e Windows 11.
-- Arquitetura 64 bits.
+Os outros arquivos da release são usados pela atualização automática. Você não precisa baixá-los.
 
 ## 🔄 Atualizações
 
-O projeto possui um sistema próprio de atualização, com verificação de versões, integridade dos arquivos e assinatura digital dos pacotes.
+O aplicativo avisa quando há uma versão nova e se atualiza sozinho, com a sua autorização. Antes de instalar, ele confere a assinatura digital e a integridade de cada arquivo. Configurações, filas, histórico e pastas são mantidos.
 
-As versões e atualizações são disponibilizadas na página oficial de releases:
+As novidades de cada versão estão na [página de releases](https://github.com/SenhorMKG/ypeletools-updates/releases).
 
-[**Acessar releases do yPeléTools**](https://github.com/SenhorMKG/ypeletools-updates/releases/latest)
+## ⚠️ Bom saber
+
+- Vídeos privados, removidos, bloqueados na sua região ou protegidos por DRM não podem ser baixados.
+- Baixe apenas conteúdo que você tem o direito de usar e respeite os termos de cada serviço.
 
 ## ❤️ Sobre
 
-O yPeléTools é um projeto independente, desenvolvido com o objetivo de oferecer praticidade, eficiência e uma experiência cada vez melhor para seus usuários.
+O yPeléTools é um projeto independente, em constante desenvolvimento.
 
 **Um aplicativo. Diversas ferramentas. Tudo em um só lugar.**
